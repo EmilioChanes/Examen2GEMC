@@ -11,7 +11,7 @@
         android:id="@+id/tvUsuario"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="TextView"
+        android:text="Usuario"
         tools:layout_editor_absoluteX="177dp"
         tools:layout_editor_absoluteY="88dp" />
 
@@ -27,7 +27,7 @@
         android:id="@+id/tvTelefono"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="TextView"
-        tools:layout_editor_absoluteX="171dp"
+        android:text="Telefono: 5546789123"
+        tools:layout_editor_absoluteX="134dp"
         tools:layout_editor_absoluteY="297dp" />
 </androidx.constraintlayout.widget.ConstraintLayout>
